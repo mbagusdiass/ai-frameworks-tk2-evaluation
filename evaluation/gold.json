@@ -1,0 +1,102 @@
+[
+  {
+    "query": "What is artificial intelligence?",
+    "answer": "Artificial intelligence enables machines to perform tasks that typically require human intelligence."
+  },
+  {
+    "query": "What is narrow AI?",
+    "answer": "Narrow AI is artificial intelligence designed to perform a specific task."
+  },
+  {
+    "query": "What is natural language processing?",
+    "answer": "Natural language processing enables computers to understand and generate human language."
+  },
+  {
+    "query": "What is computer vision?",
+    "answer": "Computer vision enables computers to interpret visual information from images and videos."
+  },
+  {
+    "query": "What is an AI agent?",
+    "answer": "An AI agent perceives its environment and takes actions to achieve goals."
+  },
+  {
+    "query": "What is machine learning?",
+    "answer": "Machine learning enables computers to learn patterns from data."
+  },
+  {
+    "query": "What is supervised learning?",
+    "answer": "Supervised learning trains models using labeled data."
+  },
+  {
+    "query": "What is unsupervised learning?",
+    "answer": "Unsupervised learning discovers patterns in unlabeled data."
+  },
+  {
+    "query": "What is reinforcement learning?",
+    "answer": "Reinforcement learning trains agents through rewards and penalties."
+  },
+  {
+    "query": "What is classification in machine learning?",
+    "answer": "Classification predicts discrete categories for input data."
+  },
+  {
+    "query": "What is deep learning?",
+    "answer": "Deep learning uses neural networks with multiple layers to learn representations from data."
+  },
+  {
+    "query": "What is an artificial neural network?",
+    "answer": "An artificial neural network is a computational model composed of interconnected artificial neurons."
+  },
+  {
+    "query": "What is an activation function?",
+    "answer": "An activation function transforms a neuron input and can introduce nonlinearity."
+  },
+  {
+    "query": "What is backpropagation?",
+    "answer": "Backpropagation computes gradients by propagating errors backward through a neural network."
+  },
+  {
+    "query": "What is a convolutional neural network?",
+    "answer": "A convolutional neural network uses convolutional layers to learn spatial features."
+  },
+  {
+    "query": "What is a large language model?",
+    "answer": "A large language model is a language model trained on large amounts of text to process and generate language."
+  },
+  {
+    "query": "What is a token in a language model?",
+    "answer": "A token is a unit of text processed by a language model."
+  },
+  {
+    "query": "What is a prompt?",
+    "answer": "A prompt is an input that guides a language model to produce a response."
+  },
+  {
+    "query": "What is temperature in text generation?",
+    "answer": "Temperature controls the randomness of token sampling during text generation."
+  },
+  {
+    "query": "What is top-k sampling?",
+    "answer": "Top-k sampling restricts token selection to the k most probable tokens."
+  },
+  {
+    "query": "What is overfitting?",
+    "answer": "Overfitting is when a model learns noise instead of patterns."
+  },
+  {
+    "query": "What is underfitting?",
+    "answer": "Underfitting occurs when a model fails to learn important patterns in the training data."
+  },
+  {
+    "query": "What is a test dataset?",
+    "answer": "A test dataset is held-out data used to evaluate a trained model."
+  },
+  {
+    "query": "What is accuracy in classification?",
+    "answer": "Accuracy is the proportion of predictions that are correct."
+  },
+  {
+    "query": "What is a loss function?",
+    "answer": "A loss function measures the discrepancy between model predictions and target values."
+  }
+]
